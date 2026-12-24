@@ -1,0 +1,12 @@
+# Write a program which accepts one number and prints all Odd number till that number
+
+def Odd(A):
+    for i in range(1,A+1):
+        if(i % 2 == 1):
+            print(i)
+
+def main():
+    Odd(10)
+    
+if __name__ == "__main__":
+    main()
